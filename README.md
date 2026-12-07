@@ -21,9 +21,6 @@
 ## 3. Notebook Tables
 
 
-
-
-## Notebook Tables
 方便您快速查找和访问不同类别的notebook。
 
 ### Benchmark
