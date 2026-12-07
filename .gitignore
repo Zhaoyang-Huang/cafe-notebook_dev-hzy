@@ -35,6 +35,7 @@ agent_result
 # Data and runtime exclusions previously inherited from Cafe.
 *.h5ad
 *.csv
+!/notebook_metadata.csv
 __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
