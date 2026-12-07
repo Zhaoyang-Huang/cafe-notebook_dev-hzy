@@ -1,4 +1,4 @@
-> This directory is for development on local WSL(Ubuntu 22.04) system by HuangDDU.
+> This directory is for development on local WSL(Ubuntu 22.04) system by Zhaoyang Huang.
 > 
 # Notebook 文件含义
 
