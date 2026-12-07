@@ -26,7 +26,7 @@
 
 ## Notebook Tables
 
-两种视图均按 CSV 中的 mod_time 从新到旧排列。
+共 190 个 Git 跟踪的 notebook。两种视图均按 CSV 中的 mod_time 从新到旧排列。
 
 <details>
 <summary>按时间 · 最新在前</summary>
